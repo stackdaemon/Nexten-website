@@ -15,7 +15,7 @@
 /* Nav section  */
 nav{
      display: flex;
-     justify-content: space-evenly;
+     justify-content: space-between;
      align-items: center;
 }
 .logo{
@@ -27,6 +27,7 @@ nav ul{
      display: flex;
      list-style: none;
      align-items: center;
+     margin-right: 50px;
 }
 nav li{
      margin-right:16px ;
@@ -117,6 +118,7 @@ nav li a:hover{
 .card{
      text-align: center;
      line-height: 10px;
+     margin-top: 70px;
 }
 .card_title{
      font-size:36px ;
